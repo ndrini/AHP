@@ -432,10 +432,10 @@ three times which will then appear as ###: '''
                 # print("\tLa alternativa ", opz[j], "\ttiene judicio global de", "{:6.4f}".format(
                 print(-("\tthe alternative "), opz[j],
                       _("\thas a global evaluation of"), "{:6.4f}".format(
-                    float(R[[j], :])))
+                    R[[j], :].item()))
 
-            # ris.append([opz[j], float(R[[j], :]) )
-            ris.append(float(R[[j], :]))
+            # ris.append([opz[j], R[[j], :].item() )
+            ris.append(R[[j], :].item())
         # self.separatore()
         if verbose:
             # La alternativa mejor ha resultado
